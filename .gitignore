@@ -1,0 +1,17 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+
+# Environment variables (API keys, secrets)
+.env
+
+# Local database & runtime outputs
+db.sqlite
+report.md
+
+# OS / editor junk
+.DS_Store
+.vscode/
